@@ -1,6 +1,6 @@
 # AGENTIC EMAIL MANAGEMENT SYSTEM
 
-This project is a multi-agent system that intelligently manages email workflows using AI agents powered by Claude (Anthropic API). The system reads emails from a Gmail inbox, classifies them, generates responses when needed, and evaluates the quality of each response — all fully automated.
+This project is a multi-agent system that intelligently manages email workflows using AI agents powered. The system reads emails from a Gmail inbox, classifies them, generates responses when needed, and evaluates the quality of each response — all fully automated.
 
 # ARCHITECTURE
 
